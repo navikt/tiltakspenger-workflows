@@ -156,9 +156,9 @@ Vurder repo-ruleset med påkrevd lint-sjekk på metarepo-main som tredje lag —
 
 Standardlistene eies her (jf. #39); repoene kopierer og avviker kun med begrunnelse.
 
-- **JVM-app, branch-gate** (`Test/build on feature branch push`): `**.md`, `.gitattributes`, `.gitHooks/**`, `.gitignore`, `.idea/**`, `.nais/alerts.yml`, `clean_lint_and_build.sh`, `CODEOWNERS`, `doc/**`, `docker-compose/**`, `docs/**`, `LICENSE`, `lint_and_build.sh`
+- **JVM-app, branch-gate** (`Test/build on feature branch push`): `**.md`, `.gitattributes`, `.gitHooks/**`, `.gitignore`, `.idea/**`, `.nais/alerts.yml`, `clean_lint_and_build.sh`, `CODEOWNERS`, `doc/**`, `docs/**`, `LICENSE`, `lint_and_build.sh`
 - **JVM-app, main** (`Build and deploy`) og **libs-publisering** (`push.yml`): samme liste som gaten — ingen egen `.github/**`-ignorering.
-- **Frontend**: `**.md`, `.env-template`, `.gitattributes`, `.gitignore`, `.husky/**`, `CODEOWNERS`, `docker-compose/**`, `LICENSE` — synkroniseres mot backend-listene i [#40](https://github.com/navikt/tiltakspenger/issues/40)-utrullingen.
+- **Frontend**: `**.md`, `.env-template`, `.gitattributes`, `.gitignore`, `.husky/**`, `CODEOWNERS`, `LICENSE` — synkroniseres mot backend-listene i [#40](https://github.com/navikt/tiltakspenger/issues/40)-utrullingen.
 - Positive `paths` er standardmønsteret for «kjør kun når X endres»: alerts-deploy (`.nais/alerts.yml` + workflow-fila selv) og dependency submission (gradle-filene + workflow-fila selv).
 
 **Beslutningen om `.github/**`** (jf. [#39](https://github.com/navikt/tiltakspenger/issues/39)): main-workflowene ignorerer IKKE `.github/**`.
